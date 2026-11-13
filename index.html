@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linus design system demo</title>
+<script src="gate.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #F2F1F3; color: #171820; font-family: "IBM Plex Sans", system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px; display: flex; flex-direction: column; gap: 24px; }
+  h1 { margin: 0; font-size: 32px; line-height: 44px; font-weight: 500; }
+  p { margin: 0; font-size: 16px; line-height: 24px; color: #676671; }
+  .cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  a.card { display: flex; flex-direction: column; gap: 8px; padding: 24px; background: #FFFFFF; border: 1px solid #D9D8DC; border-radius: 12px; box-shadow: 0 2px 10px rgba(23,24,32,.1); color: inherit; text-decoration: none; }
+  a.card:hover { border-color: #087DAE; }
+  a.card:focus-visible { outline: 2px solid transparent; box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 4px #087DAE; }
+  a.card strong { font-size: 21px; line-height: 26px; font-weight: 500; color: #087DAE; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Linus Engagement App: one design system, two places</h1>
+  <p>A demo of the Linus design system in Figma and in code, kept in step by a component map. Every screen here was written by a coding agent using only the library. The Home screen was also built in Figma from real design system components, edited there, and synced back to code.</p>
+  <div class="cards">
+    <a class="card" href="prototypes/"><strong>Clickable prototype</strong><p>Welcome, Home, a sleep check-in and Done, at phone size.</p></a>
+    <a class="card" href="storybook/"><strong>Component library</strong><p>Storybook for linus-ui: every component and variant, matching the Figma DS.</p></a>
+  </div>
+</main>
+</body>
+</html>
